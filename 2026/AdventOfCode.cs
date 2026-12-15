@@ -2,7 +2,7 @@
 {
     static void Main()
     {
-        Puzzle puzzle = new Puzzle11();
+        Puzzle puzzle = new Puzzle09();
         puzzle.Part1();
         puzzle.Part2();
 
